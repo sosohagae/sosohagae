@@ -1,4 +1,4 @@
-![필요해서 직접 만듭니다](./banner.png)
+![소소하게 만듭니다](./banner.png)
 
 # 안녕하세요, sosohagae입니다
 
